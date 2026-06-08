@@ -1,4 +1,4 @@
-# ▛///▞ CAIIN Fragment Generator
+# ▛///▞ Gerador simples de fragmentos 
 
 Gerador de fragmentos `.md` com assinaturas numéricas únicas e referências cruzadas em formato wiki-link.
 
